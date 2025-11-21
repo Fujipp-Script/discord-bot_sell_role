@@ -1,0 +1,14 @@
+{
+"name": "truewallet-role-bot",
+"version": "1.0.0",
+"description": "Discord bot: Topup by TrueWallet Gift + Buy Role",
+"type": "module",
+"main": "src/index.js",
+"scripts": {
+"start": "node src/index.js"
+},
+"engines": { "node": ">=18" },
+"dependencies": {
+"discord.js": "^14.15.3"
+}
+}
